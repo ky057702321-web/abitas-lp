@@ -246,6 +246,13 @@ body{background:#ffffff}
 .mr-s{margin:6px 0 0;font-size:10.5px;line-height:1.6;color:#7A8090}
 .rf-h.rf-h2{font-size:25px;line-height:1.45}
 .rf-cp+.rf-cpn+.rf{border-top:0}.mr+.rf-cp{display:block;margin-top:0}
+.mr-l li{flex-wrap:wrap}
+.mr-l li>div{flex:1;min-width:0}
+.mr-im{flex:0 0 100%;margin:-13px -14px 2px;width:calc(100% + 28px);aspect-ratio:16/9;overflow:hidden;border-radius:10px 10px 0 0;background:#E9EEEA}
+.mr-im img{width:100%;height:100%;object-fit:cover;display:block}
+.mr-ph{display:flex;align-items:center;justify-content:center;border-bottom:1px dashed #B9C9BE}
+.mr-ph span{font-size:13px;font-weight:700;color:#7A8090}
+.mr-im{flex:0 0 calc(100% + 28px);max-width:none}
 </style>
 </head>
 <body class="cl" data-cl="1">
@@ -761,9 +768,9 @@ body.xp-open{overflow:hidden}
 <section class="mr">
 <h1 class="mr-h">他社の見積もり、<br><em>高すぎませんか？</em></h1>
 <ol class="mr-l">
-<li><i>1</i><div><b>金額と容量を、無料でチェック</b><span>相場より高くないか、容量が合っているか。<br>他社のお見積もりも、無料で確かめます。</span></div></li>
-<li><i>2</i><div><b>「パネルが載らない」と言われた屋根も、もう一度</b><span>屋根に合うメーカーを選び、小さな屋根でも<br>電気代がほぼかからなくなったご家庭も。<small>（足立区・40代ご夫婦）</small></span></div></li>
-<li><i>3</i><div><b>電気代が、月 約<strong>9,000〜29,000</strong>円 下がった事例</b><span>足立区・練馬区・三鷹市など、<br>都内の戸建て6件の実例です。</span></div></li>
+<li><figure class="mr-im"><img src="images/merit_estimate.webp" width="800" height="533" alt="他社の御見積書の金額をペンで確認しているところ" loading="lazy"></figure><i>1</i><div><b>金額と容量を、無料でチェック</b><span>相場より高くないか、容量が合っているか。<br>他社のお見積もりも、無料で確かめます。</span></div></li>
+<li><figure class="mr-im"><img src="images/merit_panel.webp" width="900" height="675" alt="Abitasが屋根の形に合わせて設置した太陽光パネル（足立区）" loading="lazy"></figure><i>2</i><div><b>「パネルが載らない」と言われた屋根も、もう一度</b><span>屋根に合うメーカーを選び、小さな屋根でも<br>電気代がほぼかからなくなったご家庭も。<small>（足立区・40代ご夫婦）</small></span></div></li>
+<li><figure class="mr-im mr-ph"><span>写真（制作中）</span></figure><i>3</i><div><b>電気代が、月 約<strong>9,000〜29,000</strong>円 下がった事例</b><span>足立区・練馬区・三鷹市など、<br>都内の戸建て6件の実例です。</span></div></li>
 </ol>
 <p class="mr-n">お見積もりだけでもOK・無理な営業はしません</p>
 <p class="mr-s">※削減額は、太陽光・蓄電池を設置した都内の戸建て6件の事例です。設置内容・ご使用状況により異なります。</p>
