@@ -263,6 +263,13 @@ body{background:#ffffff}
 .mr-sbl li{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;padding:10px 2px;background:#F4F8F5;border-radius:8px}
 .mr-sbl b{font-size:12.5px;line-height:1.5;font-weight:900;color:#14284B}
 .mr-sbn{margin:8px 0 0;font-size:10.5px;color:#7A8090;text-align:center}
+.sfv{position:relative;height:250px;overflow:hidden;background:#DDE8F2}
+.sfv img{width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block}
+.sfv::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,0) 48%,rgba(255,255,255,.9) 88%)}
+.sfv-t{position:absolute;left:16px;right:16px;bottom:14px;z-index:1}
+.sfv-k{display:inline-block;padding:3px 10px;border-radius:999px;background:#1F8A4C;color:#fff;font-size:12.5px;font-weight:900;letter-spacing:.04em}
+.sfv-h{margin:6px 0 0;font-size:25px;line-height:1.35;font-weight:900;color:#14284B;letter-spacing:.02em}
+.sfv-h em{font-style:normal;color:#1F8A4C}
 </style>
 </head>
 <body class="cl" data-cl="1">
@@ -739,6 +746,11 @@ body.xp-open{overflow:hidden}
 
 <!-- ヘッダー -->
 <header class="cl-hd"><img src="images/8ad5d219aef8.png" alt="Abitas" class="cl-logo"></header>
+<!-- FV：太陽光の写真 -->
+<section class="sfv">
+<img src="images/fv_solar.jpg" width="900" height="675" alt="青空の下、住宅の屋根に並んだ太陽光パネル">
+<div class="sfv-t"><span class="sfv-k">太陽光・蓄電池</span><p class="sfv-h">その見積もり、<br><em>比べてみませんか？</em></p></div>
+</section>
 <!-- キャンペーンバナー（参考LP①②と同じく最上部） -->
 <a class="rf-cp ofr-img" href="#form-b"><img src="images/present_2course.webp" width="1200" height="800" alt="このページ限定特典 選べるプレゼントキャンペーン ご成約で各10万円相当 Aコース：防災セット または Bコース：スマート家電セット" fetchpriority="high"><span class="seiyaku" aria-hidden="true">ご成約で</span></a>
 <p class="rf-cpn">※お見積もり後にご成約いただいた方が対象です。※画像はイメージです。※Amazon、Amazon.co.jpおよびそのロゴはAmazon.com, Inc.またはその関連会社の商標です。</p>
