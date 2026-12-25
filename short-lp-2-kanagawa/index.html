@@ -271,6 +271,23 @@ body{background:#ffffff}
 .sfv-h{margin:6px 0 0;font-size:25px;line-height:1.35;font-weight:900;color:#14284B;letter-spacing:.02em}
 .sfv-h em{font-style:normal;color:#1F8A4C}
 .sfv{height:auto;display:flex;flex-direction:column;background:#fff}.sfv::after{display:none}.sfv-t{position:static;order:-1;padding:14px 16px 14px}.sfv img{height:230px;object-position:center 30%}.sfv-s{margin:4px 0 0;font-size:13px;font-weight:700;color:#14284B}.sfv-s b{color:#1F8A4C;font-size:16px;font-weight:900}.sfv-s small{font-size:10.5px;color:#4A5160}
+.hx{position:relative;background:linear-gradient(180deg,#5E9FE0 0%,#8DBDEB 45%,#B9D7F3 70%,#F6F8F5 100%);padding-bottom:4px}
+.hx-t{position:relative;z-index:2;padding:16px 16px 0}
+.hx-k{display:inline-block;padding:4px 10px;border-radius:4px;background:#1F8A4C;color:#fff;font-size:13px;font-weight:900;letter-spacing:.03em}
+.hx-h{margin:8px 0 0;font-size:29px;line-height:1.35;font-weight:900;color:#10213F;letter-spacing:.01em}
+.hx-s{margin:8px 0 0;font-size:14px;font-weight:900;color:#10213F}
+.hx-n{margin:0;line-height:1}
+.hx-n span{display:inline-block;font-size:44px;font-weight:900;color:#10213F;letter-spacing:-.02em;background:linear-gradient(transparent 62%,#FFD43B 62%,#FFD43B 92%,transparent 92%);padding:0 4px 0 2px}
+.hx-n small{font-size:24px;margin-left:2px}
+.hx-s2{margin:6px 0 0;font-size:14px;font-weight:900;color:#10213F}
+.hx-s2 small{font-size:11px;font-weight:700}
+.hx-ph{position:relative;z-index:1;margin-top:-30px;height:290px;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 30%);mask-image:linear-gradient(180deg,transparent 0%,#000 30%)}
+.hx-ph img{width:100%;height:100%;object-fit:cover;object-position:center 40%;display:block}
+.hx-cp{position:relative;z-index:3;margin:-56px 12px 0;border-radius:12px;overflow:hidden;box-shadow:0 6px 18px rgba(16,33,63,.22)}
+.hx-cp .rf-cp{display:block}
+.hx-btn{position:relative;z-index:3;display:flex;align-items:center;justify-content:center;gap:12px;margin:14px 12px 0;min-height:60px;border-radius:10px;background:#1F7A40;color:#fff !important;font-size:19px;font-weight:900;text-decoration:none;box-shadow:0 4px 0 #145A2E;letter-spacing:.04em}
+.hx-btn span{font-size:22px}
+.hx-note{margin:10px 12px 0;padding-bottom:12px;font-size:10px;line-height:1.6;color:#5F6675}
 </style>
 </head>
 <body class="cl" data-cl="1">
@@ -747,14 +764,20 @@ body.xp-open{overflow:hidden}
 
 <!-- ヘッダー -->
 <header class="cl-hd"><img src="images/8ad5d219aef8.png" alt="Abitas" class="cl-logo"></header>
-<!-- FV：太陽光の写真 -->
-<section class="sfv">
-<img src="images/fv_solar.jpg" width="900" height="675" alt="青空の下、住宅の屋根に並んだ太陽光パネル">
-<div class="sfv-t"><span class="sfv-k">神奈川県の戸建ての方へ</span><p class="sfv-h">太陽光・蓄電池で、<br><em>電気代を安く。</em></p><p class="sfv-s">月 約<b>9,000〜29,000</b>円 安くなった事例も<small>（都内）</small></p></div>
+<!-- FV：空と太陽光の写真＋キャンペーン -->
+<section class="hx">
+<div class="hx-t">
+<span class="hx-k">神奈川県の戸建ての方へ</span>
+<p class="hx-h">太陽光・蓄電池で、<br>電気代を安く。</p>
+<p class="hx-s">月 約</p>
+<p class="hx-n"><span>9,000〜29,000<small>円</small></span></p>
+<p class="hx-s2">安くなった事例も<small>（都内の施工事例）</small></p>
+</div>
+<div class="hx-ph"><img src="images/fv_solar.jpg" width="900" height="675" alt="青空の下、住宅の屋根に並んだ太陽光パネル"></div>
+<div class="hx-cp"><a class="rf-cp ofr-img" href="#form-b"><img src="images/present_2course.webp" width="1200" height="800" alt="このページ限定特典 選べるプレゼントキャンペーン ご成約で各10万円相当 Aコース：防災セット または Bコース：スマート家電セット" fetchpriority="high"><span class="seiyaku" aria-hidden="true">ご成約で</span></a></div>
+<a class="hx-btn" href="#form-b">お見積もりはこちら<span aria-hidden="true">→</span></a>
+<p class="hx-note">※お見積もり後にご成約いただいた方が対象です。※画像はイメージです。※Amazon、Amazon.co.jpおよびそのロゴはAmazon.com, Inc.またはその関連会社の商標です。</p>
 </section>
-<!-- キャンペーンバナー（参考LP①②と同じく最上部） -->
-<a class="rf-cp ofr-img" href="#form-b"><img src="images/present_2course.webp" width="1200" height="800" alt="このページ限定特典 選べるプレゼントキャンペーン ご成約で各10万円相当 Aコース：防災セット または Bコース：スマート家電セット" fetchpriority="high"><span class="seiyaku" aria-hidden="true">ご成約で</span></a>
-<p class="rf-cpn">※お見積もり後にご成約いただいた方が対象です。※画像はイメージです。※Amazon、Amazon.co.jpおよびそのロゴはAmazon.com, Inc.またはその関連会社の商標です。</p>
 <!-- 見積もりフォーム（参考LP①の構成） -->
 <section id="form-b" class="rf">
 <div class="rf-hd">
